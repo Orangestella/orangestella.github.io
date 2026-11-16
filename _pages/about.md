@@ -30,5 +30,6 @@ See my [CV]({{ '/cv/' | relative_url }}#internship-experience) for details.
 ## Academic Service
 
 - **AAAI 2027** — Program Committee Member
+- **ISCAS 2027** — Reviewer
 - **NeurIPS 2026** — Reviewer
 - **AAAI 2026** — Reviewer
