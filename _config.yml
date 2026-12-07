@@ -321,6 +321,7 @@ enable_publication_badges:
 filtered_bibtex_keywords:
   [
     abbr,
+    accepted,
     abstract,
     additional_info,
     altmetric,

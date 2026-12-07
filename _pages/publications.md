@@ -2,7 +2,7 @@
 layout: page
 permalink: /publications/
 title: Publications
-description: Peer-reviewed publications and preprints, listed in reverse chronological order.
+description: Accepted and published papers, followed by manuscripts under review.
 nav: true
 nav_order: 2
 ---
@@ -15,6 +15,12 @@ nav_order: 2
 
 <div class="publications">
 
-{% bibliography %}
+<h2>Accepted and Published Papers</h2>
+
+{% bibliography --query @*[accepted=true]* %}
+
+<h2>Manuscripts Under Review</h2>
+
+{% bibliography --group_by none --query @*[accepted=false]* %}
 
 </div>

@@ -1,6 +1,6 @@
 cv:
   name: Guanyu Hou
-  label: MSc in Artificial Intelligence
+  label: MSc Artificial Intelligence (Distinction)
   email: guanyuhou@foxmail.com
   website: https://orangestella.github.io/
   summary: Research in trustworthy AI, AI safety and security, and multimodal models.
@@ -12,16 +12,20 @@ cv:
       - institution: The University of Manchester
         logo: /assets/img/institutions/manchester.png
         logo_style: manchester
-        studyType: MSc Artificial Intelligence
+        studyType: MSc Artificial Intelligence (Distinction)
+        start_date: "2025"
+        end_date: "2026"
         highlights:
-          - "Expected completion: 2026"
+          - "GPA: 73.8/100"
       - institution: Oxford Brookes University
         logo: /assets/img/institutions/oxford-brookes.png
         logo_style: oxford-brookes
         area: Software Engineering
         studyType: BSc with First Class Honours
+        start_date: "2021"
+        end_date: "2025"
         highlights:
-          - "Completed: 2025"
+          - "GPA: 76.9/100"
     Internship Experience:
       - company: Shanghai Artificial Intelligence Laboratory (PJLab)
         logo: /assets/img/institutions/pjlab.png

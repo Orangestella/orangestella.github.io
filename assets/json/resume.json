@@ -3,15 +3,18 @@
     "name": "Guanyu Hou",
     "email": "guanyuhou@foxmail.com",
     "url": "https://orangestella.github.io/",
-    "summary": "Research in AI safety and security."
+    "summary": "Research in AI safety and security.",
+    "label": "MSc Artificial Intelligence (Distinction)"
   },
   "education": [
     {
       "institution": "The University of Manchester",
       "logo": "/assets/img/institutions/manchester.png",
       "logo_style": "manchester",
-      "studyType": "MSc Artificial Intelligence",
-      "highlights": ["Expected completion: 2026"]
+      "studyType": "MSc Artificial Intelligence (Distinction)",
+      "start_date": "2025",
+      "end_date": "2026",
+      "highlights": ["GPA: 73.8/100"]
     },
     {
       "institution": "Oxford Brookes University",
@@ -19,7 +22,9 @@
       "logo_style": "oxford-brookes",
       "area": "Software Engineering",
       "studyType": "BSc with First Class Honours",
-      "highlights": ["Completed: 2025"]
+      "start_date": "2021",
+      "end_date": "2025",
+      "highlights": ["GPA: 76.9/100"]
     }
   ],
   "work": [
